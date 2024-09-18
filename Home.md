@@ -13,5 +13,10 @@ En el primer día hemos recordado algunos aspectos importantes de git y Markdown
 ## Día 2:
 En el segundo día hemos aprendido a hacer diseños artísticos en 2D mediante Inkscape. Algunos ejemplos:
 
+![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/picture1.png)
+
+![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/picture2.png)
+
+![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/picture3.png)
 
 
