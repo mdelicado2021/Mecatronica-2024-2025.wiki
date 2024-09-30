@@ -26,4 +26,13 @@ quitarle el relleno y modificar el contorno.
 
 ![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/picture3.png)
 
+## Día 3:
+Hoy hemos empezado a utilizar una nueva herramienta para diseño 3D, FreeCAD. En ella se pueden diseñar
+piezas, para su posterior impresión 3D, útiles en nuestros trabajos. Algunos ejemplos del trabajo de hoy:
+
+* Primero hemos trabajado sobre un archivo ya creado generando rotaciones y traslaciones.
+
+
+* También hemos creado nuestras primeras piezas como este taladro.
+
 
