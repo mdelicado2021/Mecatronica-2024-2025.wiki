@@ -32,7 +32,14 @@ piezas, para su posterior impresión 3D, útiles en nuestros trabajos. Algunos e
 
 * Primero hemos trabajado sobre un archivo ya creado generando rotaciones y traslaciones.
 
+![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/isometric_EBC.png)
+
+![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/frontal_EBC.png)
 
 * También hemos creado nuestras primeras piezas como este taladro.
+
+![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/isometric_drill.png)
+
+![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/forntal_drill.png)
 
 
