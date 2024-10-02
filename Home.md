@@ -42,4 +42,18 @@ piezas, para su posterior impresión 3D, útiles en nuestros trabajos. Algunos e
 
 ![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/forntal_drill.png)
 
+## Día 4:
+Hoy seguimos utilizando FreeCAD. En este caso, hemos diseñado piezas a partir de dibujos 2D, esquemas,
+croquis o planos. Se trata de conseguir los puntos de vista de las piezas 3D, obteniendo así el alzado,
+el perfil o la planta. Estos esquemas se pueden hacer de múltiples maneras: importando ficheros svg,
+mediante formas 2D predefinidas, dibujando figuras desde cero o mediante el banco de trabajo de Sketcher,
+que sirve para crear croquis, utilizando la técnica de Restricciones de bocetos. En este caso, diseñamos
+una "ficha de casino".
+
+![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/sketcher_coin.png)
+
+![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/coin.png)
+
+
+
 
