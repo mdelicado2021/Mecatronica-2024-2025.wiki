@@ -54,6 +54,14 @@ una "ficha de casino".
 
 ![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/coin.png)
 
+## Día 5:
+Hoy hemos estado diseñando objetos 2D resueltos mediante bocetos con restricciones sumergiéndonos así en
+el dibujo técnico 2D. Hemos hecho algunos diseños como este:
+
+![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/design1.png)
+
+![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/design1_sol.png)
+
 
 
 
