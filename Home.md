@@ -69,7 +69,3 @@ Hoy hemos trabajado en el diseño de ensamblajes en 3D utilizando FreeCAD. El ob
 * **Creación de ensamblajes**: Se nos enseñó a importar varias piezas diseñadas previamente y a organizarlas en un solo archivo de ensamblaje.
 * **Restricciones geométricas**: Hemos aplicado restricciones como coincidir caras, alinear ejes y definir distancias entre piezas.
 * **Práctica con un modelo de ejemplo**: Utilizamos un archivo de ensamblaje base para practicar los movimientos y la colocación de componentes dentro del ensamblaje.
-
-A continuación, algunos ejemplos de los ensamblajes trabajados:
-
-![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/ensamblaje1.png)
