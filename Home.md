@@ -69,3 +69,16 @@ Hoy hemos trabajado en el diseño de ensamblajes en 3D utilizando FreeCAD. El ob
 * **Creación de ensamblajes**: Se nos enseñó a importar varias piezas diseñadas previamente y a organizarlas en un solo archivo de ensamblaje.
 * **Restricciones geométricas**: Hemos aplicado restricciones como coincidir caras, alinear ejes y definir distancias entre piezas.
 * **Práctica con un modelo de ejemplo**: Utilizamos un archivo de ensamblaje base para practicar los movimientos y la colocación de componentes dentro del ensamblaje.
+
+## Día 7
+
+Hoy hemos aprendido a diseñar y simular garras mecánicas simples utilizando FreeCAD. La clase se centró en entender los mecanismos de movimiento y cómo estos se pueden aplicar para crear dispositivos de sujeción automatizados. Algunos de los puntos clave del día fueron:
+
+* **Diseño de garras**: Comenzamos diseñando los componentes individuales de una garra, como los brazos y el soporte central.
+* **Articulaciones y movimientos**: Aplicamos restricciones para permitir el movimiento de las garras y entender cómo se articulan.
+* **Simulación de funcionamiento**: Usamos FreeCAD para simular el movimiento de la garra, comprobando que el mecanismo era funcional.
+
+Aquí un ejemplo de uno de los diseños de garras mecánicas realizados hoy:
+
+![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/garras_mecanicas.png)
+
