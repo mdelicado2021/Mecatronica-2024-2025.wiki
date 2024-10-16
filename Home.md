@@ -80,5 +80,5 @@ Hoy hemos aprendido a diseñar y simular garras mecánicas simples utilizando Fr
 
 Aquí un ejemplo de uno de los diseños de garras mecánicas realizados hoy:
 
-![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/garras_mecanicas.png)
+![imagen](https://github.com/mdelicado2021/Mecatronica-2024-2025/blob/main/images/mech_claw.png)
 
