@@ -123,33 +123,6 @@ Hoy hemos profundizado en el uso de **KiCad** para el diseño de PCBs, siguiendo
 
 Esta práctica consolidó nuestras habilidades en el diseño de circuitos electrónicos profesionales.  
 
-## Conocimientos Aplicados al Proyecto Final
-
-El proyecto final de la asignatura ha integrado de manera práctica los conocimientos adquiridos a lo largo del curso. A continuación, se detalla cómo se aplicaron en cada fase del desarrollo:
-
-### Diseño 2D y 3D  
-- **Inkscape**: Utilizado para diseñar logotipos, etiquetas y elementos gráficos del proyecto.  
-- **FreeCAD**: Creación y ensamblaje de piezas 3D, incluyendo soportes, carcasas y componentes estructurales. Se aplicaron técnicas avanzadas de diseño paramétrico y restricciones geométricas.
-
-### Electrónica y PCBs  
-- **Esquema eléctrico**: Diseñado utilizando **KiCad**, asegurando conexiones correctas entre sensores, actuadores y microcontroladores.  
-- **Diseño de PCB**: Creación de placas de circuito impreso para soportar los componentes electrónicos del sistema, aplicando reglas de diseño y generando archivos Gerber.  
-
-### Programación y Control Digital  
-- **Control de motores**: Implementado mediante señales PWM generadas en una FPGA para gestionar velocidad y dirección.  
-- **Diseño digital en FPGA**: Se utilizó **Icestudio** para implementar módulos lógicos y de control, integrando temporizadores y sistemas de control de señal.  
-- **Procesador RISC-V en FPGA**: Desarrollo de programas básicos en ensamblador para gestionar entradas y salidas digitales.  
-
-### Integración de Sistemas  
-- **Sensores y actuadores**: Implementación de un sistema de control basado en datos adquiridos de sensores para activar actuadores y motores.  
-- **Sincronización de señales**: Uso de técnicas de diseño digital para garantizar la coherencia entre componentes electrónicos y mecánicos.  
-
-### Simulación y Validación  
-- Simulación de esquemas eléctricos y funcionalidad de PCBs antes de la fabricación.  
-- Validación de movimientos y restricciones en ensamblajes 3D mediante FreeCAD.  
-- Pruebas de funcionamiento de los diseños digitales en FPGA para asegurar su correcta ejecución.  
-
-Este proyecto final refleja la integración de conocimientos teóricos y prácticos, demostrando la capacidad de diseñar, construir e implementar un sistema mecatrónico funcional desde cero.  
 
 ## Últimos días
 
